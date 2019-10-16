@@ -1,9 +1,9 @@
 # Links
 
-- Web: https://evilfactory.id (under maintenance)
-- Blog: https://blog.evilfactory.id (active)
-- Project: https://mine.evilfactory.id (active)
-- RNDC: https://rndc.evilfactory.id (active, proxied)
+- Web: https://evilfactory.id (under maintenance, engineering)
+- Blog: https://blog.evilfactory.id (active, evangelist)
+- RNDC: https://rndc.evilfactory.id (active, R&D)
+- Project: https://mine.evilfactory.id (active, engineering and R&D)
 
 ## Web
 
